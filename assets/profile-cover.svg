@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="224" viewBox="0 0 960 224" role="img" aria-labelledby="title desc">
+  <title id="title">Murillo Oliveira</title>
+  <desc id="desc">Portfólio de desenvolvimento web</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#111c2b"/><stop offset="1" stop-color="#162e41"/></linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9bc8da" opacity=".23"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="222" rx="19" fill="url(#base)" stroke="#38546a" stroke-width="2"/>
+  <path d="M630 12h305v200H630z" fill="url(#dots)"/>
+  <path d="M45 56h30" stroke="#8ce7ce" stroke-width="3" stroke-linecap="round"/>
+  <text x="88" y="61" fill="#a8dfd5" font-family="monospace" font-size="15" letter-spacing="3">PORTFÓLIO</text>
+  <text x="43" y="130" fill="#f5f9fc" font-family="DejaVu Sans,Arial,sans-serif" font-size="56" font-weight="700">Murillo Oliveira</text>
+  <text x="46" y="173" fill="#c6d8e7" font-family="DejaVu Sans,Arial,sans-serif" font-size="24">Desenvolvimento web</text>
+  <rect x="728" y="55" width="158" height="112" rx="14" fill="#152c3e" stroke="#638394" stroke-width="2"/>
+  <path d="m772 98-15 14 15 14m70-28 15 14-15 14m-25-38-20 48" fill="none" stroke="#8ce7ce" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
