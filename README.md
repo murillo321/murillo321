@@ -5,8 +5,12 @@ Desenvolvo aplicações web com **PHP, JavaScript e SQL**. Estou concluindo o t�
 
 [**LinkedIn**](https://www.linkedin.com/in/murillo-barboza-de-oliveira-44278a3ba/)
 
-## Ferramentas que uso
+## O que já fiz na prática
 
-**Interfaces:** HTML, CSS e JavaScript  
-**Servidor e dados:** PHP, SQL, MySQL/MariaDB e PostgreSQL  
-**Fluxo de trabalho:** Git, GitHub e Linux
+- **Design responsivo:** desenho interfaces e adapto os layouts para celular e desktop.
+- **Publicação e banco de dados:** publiquei uma aplicação em um subdomínio no cPanel e configurei a conexão com PostgreSQL em outro servidor, porque a hospedagem não oferecia suporte ao banco. Também já modelei tabelas e relacionamentos do zero.
+- **Git em equipe:** trabalhei com branches, commits e merges em projetos em grupo.
+
+**Tecnologias que uso:** HTML, CSS, JavaScript, PHP, SQL, MySQL/MariaDB, PostgreSQL, Git e Linux.
+
+**Em estudos e laboratório:** autenticação, permissões e integração com APIs REST; configuração de contêineres de PHP e banco de dados em uma rede Docker.
