@@ -1,20 +1,23 @@
-# Murillo Barboza de Oliveira
+<!-- A capa está no próprio repositório; não depende de serviços externos. -->
+[![Murillo Oliveira · Desenvolvimento web](./assets/profile-cover.svg)](https://github.com/murillo321)
 
-Estou concluindo o Técnico em Informática para Internet na ETEC de Santa Isabel. Desenvolvo aplicações web e busco minha primeira oportunidade em tecnologia.
+Desenvolvo aplicações web com **PHP, JavaScript e SQL**. Estou concluindo o técnico em Informática para Internet na **ETEC de Santa Isabel** e busco minha primeira oportunidade em TI.
 
-## Tecnologias
+[**Ver meu projeto**](#pettisco) · [**LinkedIn**](https://www.linkedin.com/in/murillo-barboza-de-oliveira-44278a3ba/)
 
-- **Front-end:** HTML, CSS, JavaScript e layouts responsivos
-- **Back-end:** PHP e integração com APIs REST
-- **Bancos de dados:** SQL, MySQL, PostgreSQL e modelagem relacional
-- **Ferramentas:** Git, GitHub e Linux
+## Pettisco
 
-## Projeto em destaque
+**Do clique no carrinho ao pedido registrado no banco.** O Pettisco é um sistema web de pet shop que desenvolvi em equipe no curso técnico.
 
-### [Pettisco](https://github.com/murillo321/Pettisco)
+| Minha contribuição | Como funciona |
+| :--- | :--- |
+| Carrinho sem recarregar a página | O JavaScript envia a nova quantidade ao PHP, que responde em JSON com os valores atualizados. |
+| Finalização de pedidos | O pedido e seus itens são registrados no MariaDB, e o cliente vê a confirmação da compra. |
 
-Sistema web de pet shop desenvolvido em equipe. Implementei a atualização de quantidades e subtotais do carrinho sem recarregar a página, a tela de confirmação da compra e o registro dos pedidos em MariaDB.
+[**Abrir repositório**](https://github.com/murillo321/Pettisco) · [**Ver minha implementação**](https://github.com/murillo321/Pettisco/commit/289963fd85b2d2991890ab120b4b8d0177e4850c)
 
-## Contato
+### Ferramentas que uso
 
-[LinkedIn](https://www.linkedin.com/in/murillo-barboza-de-oliveira-44278a3ba/)
+**Interfaces:** HTML, CSS e JavaScript  
+**Servidor e dados:** PHP, SQL, MySQL/MariaDB e PostgreSQL  
+**Fluxo de trabalho:** Git, GitHub e Linux
